@@ -1,0 +1,12 @@
+2026/02/01 20:37:15 [emerg] 19040#7400: invalid number of arguments in "root" directive in C:\nginx\nginx-1.29.4/conf/nginx.conf:42
+2026/02/01 20:39:17 [emerg] 18768#18920: invalid number of arguments in "root" directive in C:\nginx\nginx-1.29.4/conf/nginx.conf:42
+2026/02/01 20:40:17 [emerg] 7308#9380: invalid number of arguments in "root" directive in C:\nginx\nginx-1.29.4/conf/nginx.conf:42
+2026/02/01 20:40:35 [emerg] 4340#18264: invalid number of arguments in "root" directive in C:\nginx\nginx-1.29.4/conf/nginx.conf:42
+2026/02/01 20:47:28 [emerg] 10948#7212: invalid number of arguments in "root" directive in C:\nginx\nginx-1.29.4/conf/nginx.conf:42
+2026/02/01 20:49:35 [emerg] 7260#14368: invalid number of arguments in "root" directive in C:\nginx\nginx-1.29.4/conf/nginx.conf:42
+2026/02/01 20:52:19 [emerg] 8752#4572: invalid number of arguments in "alias" directive in C:\nginx\nginx-1.29.4/conf/nginx.conf:57
+2026/02/01 20:58:59 [emerg] 17500#13492: invalid number of arguments in "alias" directive in C:\nginx\nginx-1.29.4/conf/nginx.conf:57
+2026/02/01 21:05:05 [emerg] 19416#1656: "location" directive is not allowed here in C:\nginx\nginx-1.29.4/conf/nginx.conf:65
+2026/02/01 21:07:39 [emerg] 16076#18672: location "/50x.html" is outside location "/static/" in C:\nginx\nginx-1.29.4/conf/nginx.conf:60
+2026/02/01 21:09:01 [emerg] 3364#12696: unexpected "}" in C:\nginx\nginx-1.29.4/conf/nginx.conf:123
+2026/02/01 21:10:45 [emerg] 18424#8400: bind() to 0.0.0.0:80 failed (10013: Foi feita uma tentativa de acesso a um soquete de uma maneira que é proibida pelas permissões de acesso)
